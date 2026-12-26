@@ -1,0 +1,27 @@
+{
+  "name": "ニュウガクセツメイ｜入学説明会の資料セット",
+  "short_name": "ニュウガクセツメイ",
+  "description": "説明会：日付・時刻・場所・対象・予定人数（配る部数＝人数＋予備）。進行：時刻・内容・担当（校長あいさつ・学校生活・生徒指導・保健・事務・PTA・制服業者）。資料：①学校の概要（教育目標・学級数・日課表）②入学までに準備する物（品名・値段・買",
+  "id": "/nyuugaku-setsumei/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
